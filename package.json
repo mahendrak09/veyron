@@ -1,0 +1,13 @@
+{
+  "name": "veyron",
+  "version": "1.0.0",
+  "description": "A modern, responsive web application project",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8000",
+    "test": "echo \"No tests specified\""
+  },
+  "keywords": ["web", "application", "responsive", "modern"],
+  "author": "Mahendra Kumar",
+  "license": "ISC"
+}
